@@ -1,6 +1,6 @@
 # Hypnotic Circles — Thrust & Threat (1988)
 
-[Run the demo in your browser](https://chriz74x.github.io/hypnotic-circles-amiga/)
+[Run the demo in your browser](https://chriz74x.github.io/hypnotic-circles-amiga/index.html)
 
 ![Hypnotic Circles](screenshot.png)
 
